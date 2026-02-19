@@ -33,3 +33,6 @@ Thumbs.db
 .env.local
 auth.json
 config.toml
+
+#Inner files
+docs/
