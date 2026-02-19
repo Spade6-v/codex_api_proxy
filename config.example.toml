@@ -1,0 +1,16 @@
+# Codex CLI 配置示例
+# 复制到 ~/.codex/config.toml 并修改
+
+profile = "my_provider"
+
+[model_providers.my_provider]
+name = "my_provider"
+base_url = "http://localhost:8080/v1"    # 指向代理地址
+wire_api = "responses"                    # 必须使用 responses
+
+[profiles.my_provider]
+model = "your-model-name"                 # 你的模型名称
+model_provider = "my_provider"
+model_reasoning_effort = "high"           # 推理努力程度: low/medium/high
+model_supports_reasoning_summaries = true  # 关键! 启用思维链显示
+model_reasoning_summary = "detailed"       # 思维链详细程度: concise/detailed
